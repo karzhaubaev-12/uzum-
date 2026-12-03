@@ -1,0 +1,64 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.body{
+    background-color: black;
+}
+
+.img{
+    width: 100px;
+}
+
+.con{
+    background-color: blue;
+    width: 200px;
+    padding: 10px;
+}
+
+.price{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.price2{
+    font-size: 15px;
+    font-weight: bold;
+}
+.price3{
+    background-color: yellow;
+    font-size: 10px;
+    font-weight: bold;
+    padding-left: 10px;
+    margin-right: 109px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.name{
+    font-size: 10px;
+    font-weight: bold;
+}
+.sharx{
+    font-size: 8px;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.btn{
+    color: red;
+    background-color: black;
+    border: 0;
+    border-radius: 5px;
+    padding-left: 50px;
+    padding-right: 50px;
+    
+}
+
+.big-con{
+    display: flex;
+    gap: 10px;
+}
